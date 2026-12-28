@@ -1,0 +1,80 @@
+<!--Armamos nuestro frontend-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GastoFlash</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="dollar.png">
+</head>
+<body>
+
+    <!-- 1. SECCIÓN DE AUTENTICACIÓN -->
+    <section id="auth-section" class="container">
+        <h1>GastoFlash</h1>
+
+        <div class="tabs">
+            <button type="button" id="tab-login" class="active">Iniciar Sesión</button>
+            <button type="button" id="tab-register">Registrarse</button>
+        </div>
+
+        <!--Formulario de Login-->
+        <form id="login-form">
+            <input type="email" id="login-email" placeholder="Correo Electrónico" required>
+            <input type="password" id="login-password" placeholder="Contraseña" required>
+            <button type="submit">Entrar</button>
+        </form>
+
+        <!-- Formulario de Registro (oculto al inicio) -->
+        <form id="register-form" class="hidden"> <!--Clase hidden para cambiar de pantalla.-->
+            <input type="text" id="register-name" placeholder="Nombre" required>
+            <input type="email" id="register-email" placeholder="Email" required>
+            <input type="password" id="register-password" placeholder="Contraseña" required>
+            <button type="submit">Crear Cuenta</button>
+        </form>
+        
+        <p id="auth-message"></p>
+    </section>
+
+    <!-- 2. SECCIÓN PRINCIPAL DE GASTOS (oculta al inicio) -->
+     <section id="app-section" class="container hidden"> 
+        <header>
+        <h1 class="registro">Control de Gastos</h1>
+        <button type="button" id="logout-btn">Cerrar sesión</button>
+    </header>
+
+    <div class="summary-card">
+        <p>Total gastado</p>
+        <h2 id="total-amount">$0.00</h2>
+    </div>
+
+    <!-- Formulario para agregar gasto -->
+     <form id="expense-form">
+        <input type="number" id="expense-amount" step="0.01" placeholder="Monto (ej: 120.50)" required>
+        <select id="expense-category" required>
+            <option value="Comida">Comida</option>
+            <option value="Transporte">Transporte</option>
+            <option value="Servicios">Servicios</option>
+            <option value="Ocio">Ocio</option>
+            <option value="Otros">Otros</option>
+        </select>
+        <input type="text" id="expense-description" placeholder="Descripción (opcional)">
+        <input type="date" id="expense-date" required>
+        <button type="submit">Agregar gasto</button>
+     </form>
+
+     <ul id="expense-list"></ul>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 GastoFlash &mdash; Desarrollado por <span id="autor">Paco Ruiz</span></p>
+        <p class="atribucion">
+            Icono creado por <a href="URL_QUE_TE_DIO_LA_PAGINA" target="_blank" rel="noopener noreferrer">Magnific</a>
+        </p>
+    </footer>
+    <script src="app.js"></script>
+
+</body>
+</html>

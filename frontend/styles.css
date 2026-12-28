@@ -1,0 +1,175 @@
+/*Estilo y disño para la app*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Clase para cambiar de pantalla */
+.hidden {
+    display: none !important;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+/* Tabs (Iniciar Sesión / Registrarse) */
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e5e7eb;
+    color: #374151;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    background-color: #10b981;
+    color: #fff;
+}
+
+/* Formularios */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px; /* Evita zoom automático en iPhone */
+}
+
+button[type="submit"] {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #10b981;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#auth-message {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #ef4444;
+}
+
+/* Encabezado y botón de cerrar sesión */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+header h1 {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+#logout-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fee2e2;
+    color: #b91c1c;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Tarjeta de resumen */
+.summary-card {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.summary-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.summary-card h2 {
+    font-size: 2rem;
+    margin-top: 4px;
+}
+
+/* Lista de gastos */
+#expense-list {
+    list-style: none;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#expense-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #ef4444;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
