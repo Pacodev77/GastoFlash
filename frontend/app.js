@@ -1,6 +1,6 @@
 // Bloque 1: Configuración y "ganchos" del DOM
 
-const API_URL = "http://127.0.0.1:8000"
+const API_URL = "https://gastoflash-api.onrender.com";
 
 // Secciones
 const authSection = document.getElementById("auth-section")
